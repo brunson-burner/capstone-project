@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bip71hqnc8iug"]
+
+[ext_resource type="Script" uid="uid://cw47mbidstp44" path="res://ui/player_ui.gd" id="1_cfom6"]
+
+[node name="Player UI" type="CanvasLayer" unique_id=634904833]
+script = ExtResource("1_cfom6")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1573906398]
+offset_right = 40.0
+offset_bottom = 40.0

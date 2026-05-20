@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://chd8e0wxlurdn"]
+
+[node name="World_1" type="Node2D" unique_id=1896714067]
+
+[node name="Background" type="TileMapLayer" parent="." unique_id=2047391658]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="Background" unique_id=1868189522]
+
+[node name="TileMapLayer2" type="TileMapLayer" parent="Background" unique_id=191173865]
+
+[node name="TileMapLayer3" type="TileMapLayer" parent="Background" unique_id=1147223795]
+
+[node name="Path" type="TileMapLayer" parent="." unique_id=258312685]

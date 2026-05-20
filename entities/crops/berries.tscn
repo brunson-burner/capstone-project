@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cb20k1tbnnkch"]
+
+[ext_resource type="PackedScene" uid="uid://brepvjml63ry7" path="res://entities/crops/base_crop.tscn" id="1_uasn8"]
+[ext_resource type="Texture2D" uid="uid://b5ccyh5jc8fpd" path="res://entities/crops/berries_full.png" id="2_xgtwf"]
+[ext_resource type="Texture2D" uid="uid://c3eag1us8dres" path="res://entities/crops/berries.png" id="3_gyc32"]
+
+[node name="berries" unique_id=800545776 instance=ExtResource("1_uasn8")]
+upgrade_crop_image = ExtResource("2_xgtwf")
+
+[node name="Sprite2D" parent="." index="0" unique_id=795185096]
+texture = ExtResource("3_gyc32")

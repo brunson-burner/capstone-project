@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://brepvjml63ry7"]
+
+[ext_resource type="Script" uid="uid://cu24g8nm5pbg0" path="res://entities/crops/base_crop.gd" id="1_hw13i"]
+
+[node name="Crop" type="Node2D" unique_id=800545776]
+script = ExtResource("1_hw13i")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=795185096]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=903318696]
+
+[node name="Timer" type="Timer" parent="." unique_id=1085255280]
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=2144438177]

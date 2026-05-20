@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cg6n444mum8uq"]
+
+[ext_resource type="Script" uid="uid://b5f7tx8t5i6p7" path="res://ui/game_end_screen.gd" id="1_ymspo"]
+
+[node name="GameEndScreen" type="CanvasLayer" unique_id=185928570]
+script = ExtResource("1_ymspo")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1876252514]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=142988765]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="CenterContainer" unique_id=1437023699]
+layout_mode = 2

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://1shu4u0g6jxk"]
+
+[ext_resource type="PackedScene" uid="uid://brepvjml63ry7" path="res://entities/crops/base_crop.tscn" id="1_beee0"]
+[ext_resource type="Texture2D" uid="uid://dlma6o5foplnp" path="res://entities/crops/raddish_full.png" id="2_3axyt"]
+[ext_resource type="Texture2D" uid="uid://ejotrq6pf780" path="res://entities/crops/raddish.png" id="2_4hb5r"]
+
+[node name="raddish" unique_id=800545776 instance=ExtResource("1_beee0")]
+upgrade_crop_image = ExtResource("2_3axyt")
+
+[node name="Sprite2D" parent="." index="0" unique_id=795185096]
+texture = ExtResource("2_4hb5r")
