@@ -8,3 +8,6 @@ script = ExtResource("1_xkocg")
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=605255858]
 offset_right = 40.0
 offset_bottom = 40.0
+
+[node name="Button" type="Button" parent="PanelContainer" unique_id=2002152473]
+layout_mode = 2
